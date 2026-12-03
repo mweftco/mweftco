@@ -1,33 +1,33 @@
 VERA DAILY REPORT // AURELIA CONTENT AGENT
 ==================================================
-Date: December 01, 2026 | Time: 09:41 PM
+Date: December 03, 2026 | Time: 02:47 AM
 Post #: 8
-OUTFIT: THE TWEED HERITAGE
-SUBTITLE: Country Gentleman
-CATEGORY: HERITAGE
-MODEL: White Male Model
+OUTFIT: THE OLIVE FIELD JACKET
+SUBTITLE: Smart Casual
+CATEGORY: SMART CASUAL
+MODEL: Male Model
 --------------------------------------------------
-FULL LOOK: brown herringbone tweed blazer, cream merino sweater, olive corduroy trousers, brown brogue boots
-JACKET: brown herringbone tweed blazer with suede elbow patches, notch lapels, patch pockets
-SHIRT: cream merino wool crew neck sweater in fine knit with slim fit
-TIE: no tie, sweater replaces shirt and tie for rustic country elegance
-TROUSERS: olive green corduroy trousers with flat front, slim fit, soft wale texture
-SHOES: brown leather brogue boots with wingtip detailing and commando rubber sole
-ACCESSORIES: wool check scarf, brown leather belt, vintage leather strap watch, flat cap
+FULL LOOK: olive green field jacket, white oxford shirt, dark indigo jeans, brown suede chukka boots
+JACKET: olive green cotton field jacket with four pockets, button closure, military-inspired relaxed fit
+SHIRT: white oxford button-down shirt with soft collar and barrel cuffs
+TIE: no tie, casual open collar style for relaxed smart casual look
+TROUSERS: dark indigo raw denim jeans with slim fit, minimal distressing, clean hem
+SHOES: brown suede chukka boots in desert boot style with crepe rubber sole
+ACCESSORIES: canvas webbed belt, brown leather strap watch, aviator sunglasses
 --------------------------------------------------
-FABRIC: Blazer: Harris Tweed Wool | Sweater: Merino Wool | Trousers: Cotton Corduroy
-COLOR: Brown Herringbone, Cream, Olive Green, Tan
-AVOID: Black shoes, synthetic fabrics, formal dress shirt underneath, modern smart accessories
-OCCASION: Countryside Walk, Autumn Event, Traditional Pub, Weekend Escape
+FABRIC: Jacket: Waxed Cotton | Shirt: Oxford Cotton | Jeans: Raw Denim | Boots: Suede
+COLOR: Olive Green, White, Dark Indigo, Tan Brown
+AVOID: Formal shoes, bright colors, baggy loose jeans, sports sneakers with smart casual
+OCCASION: Weekend Brunch, Casual Friday, Day Out, Travel, Coffee Meeting
 --------------------------------------------------
 STATS:
-  XP Earned Today: 81
+  XP Earned Today: 90
   AURELIA Level: 1
-  AURELIA XP: 81/100
-  Daily Reach: 3366 views
-  Total Global Reach: 3366 views
+  AURELIA XP: 90/100
+  Daily Reach: 6720 views
+  Total Global Reach: 6720 views
 ==================================================
 Message for Meraj-nim (+918929520956):
-AURELIA posted today: THE TWEED HERITAGE (HERITAGE)
+AURELIA posted today: THE OLIVE FIELD JACKET (SMART CASUAL)
 Check it at: https://mweftco.github.io/mweftco/posts/post-008.html
 ==================================================
