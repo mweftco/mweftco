@@ -1,33 +1,33 @@
 VERA DAILY REPORT // AURELIA CONTENT AGENT
 ==================================================
-Date: December 13, 2026 | Time: 06:07 PM
+Date: December 14, 2026 | Time: 07:47 PM
 Post #: 8
-OUTFIT: THE CREAM TUXEDO
-SUBTITLE: Summer Black Tie
-CATEGORY: SUMMER BLACK TIE
-MODEL: Black Male Model
+OUTFIT: THE BURGUNDY VELVET
+SUBTITLE: Statement Elegance
+CATEGORY: STATEMENT
+MODEL: Female Model
 --------------------------------------------------
-FULL LOOK: cream white dinner jacket, black dress trousers, black bow tie, black patent shoes, black cummerbund
-JACKET: cream white shawl lapel dinner jacket with single button, jetted pockets, black silk lapel facing
-SHIRT: white pleated front dress shirt with wing collar and black stud buttons
-TIE: black silk self-tie bow tie in classic shape matching lapel facing
-TROUSERS: black tuxedo trousers with satin side stripe, slim fit, no belt
-SHOES: black patent leather oxford shoes with high shine and closed lacing
-ACCESSORIES: black cummerbund, white pocket square, black onyx shirt studs
+FULL LOOK: burgundy velvet blazer, black fitted turtleneck, black tailored trousers, black monk strap shoes
+JACKET: burgundy cotton velvet blazer with peak lapels, single button, jetted pockets, luxurious sheen
+SHIRT: black fitted merino wool turtleneck in thin knit with sleek silhouette
+TIE: no tie, turtleneck replaces tie for modern elegant statement
+TROUSERS: black tailored trousers with slim fit, pressed crease, side adjusters instead of belt
+SHOES: black leather double monk strap shoes with polished finish
+ACCESSORIES: gold lapel pin, black leather watch strap, gold signet ring
 --------------------------------------------------
-FABRIC: Jacket: Lightweight Wool | Trousers: Wool with Satin Stripe | Shirt: Cotton
-COLOR: Cream White, Deep Black, Silk Sheen
-AVOID: Brown shoes, belt with tuxedo, colored accessories, short sleeves in formal setting
-OCCASION: Summer Gala, Tropical Wedding, Cruise Dinner, Resort Evening Event
+FABRIC: Blazer: Cotton Velvet | Turtleneck: Merino Wool | Trousers: Wool Blend
+COLOR: Rich Burgundy, Deep Black, Gold Accent
+AVOID: Patterned shirt underneath, brown shoes, belt with side adjusters, casual watch
+OCCASION: Dinner Party, Cocktail Event, Date Night, Evening Function
 --------------------------------------------------
 STATS:
-  XP Earned Today: 57
+  XP Earned Today: 93
   AURELIA Level: 1
-  AURELIA XP: 57/100
-  Daily Reach: 6758 views
-  Total Global Reach: 6758 views
+  AURELIA XP: 93/100
+  Daily Reach: 1247 views
+  Total Global Reach: 1247 views
 ==================================================
 Message for Meraj-nim (+918929520956):
-AURELIA posted today: THE CREAM TUXEDO (SUMMER BLACK TIE)
+AURELIA posted today: THE BURGUNDY VELVET (STATEMENT)
 Check it at: https://mweftco.github.io/mweftco/posts/post-008.html
 ==================================================
