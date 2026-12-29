@@ -1,33 +1,33 @@
 VERA DAILY REPORT // AURELIA CONTENT AGENT
 ==================================================
-Date: December 28, 2026 | Time: 11:59 AM
+Date: December 29, 2026 | Time: 11:24 AM
 Post #: 8
-OUTFIT: THE TEAL VELVET SMOKING
-SUBTITLE: Bold Evening
-CATEGORY: EVENING LUXE
-MODEL: Black Male Model
+OUTFIT: THE CLASSIC TUXEDO
+SUBTITLE: Black Tie Perfection
+CATEGORY: BLACK TIE
+MODEL: Female Model
 --------------------------------------------------
-FULL LOOK: teal blue velvet smoking jacket, black silk shirt, black trousers, black velvet slippers
-JACKET: teal blue velvet smoking jacket with shawl collar in black silk, frog closures
-SHIRT: black silk dress shirt with hidden button placket and subtle natural sheen
-TIE: no tie, smoking jacket shawl collar replaces traditional neck accessory
-TROUSERS: black tailored evening trousers with satin side stripe and high waist
-SHOES: black velvet Albert slippers with gold embroidery and leather sole
-ACCESSORIES: gold chain necklace, black silk pocket square, gold dress ring
+FULL LOOK: black peak lapel tuxedo, crisp white pleated dress shirt, black satin bow tie, black patent leather oxford shoes
+JACKET: black wool peak lapel tuxedo jacket with satin lapel facing, single button, jetted pockets
+SHIRT: white pleated front tuxedo shirt with wing collar, black stud buttons, French cuffs
+TIE: black satin silk bow tie in classic butterfly shape, self-tie style
+TROUSERS: black wool tuxedo trousers with satin side stripe, slim fit, no belt loops
+SHOES: black patent leather oxford shoes with closed lacing and high gloss mirror finish
+ACCESSORIES: white silk pocket square, black onyx cufflinks, slim dress watch
 --------------------------------------------------
-FABRIC: Jacket: Cotton Velvet with Silk Collar | Shirt: Pure Silk | Slippers: Velvet
-COLOR: Teal Blue, Deep Black, Gold
-AVOID: Bright clashing colors, casual shoes, belt with evening wear, loud patterns
-OCCASION: Private Dinner, VIP Event, After Hours Lounge, Exclusive Party
+FABRIC: Jacket & Trousers: 100% Super 120s Wool | Shirt: Premium Egyptian Cotton
+COLOR: Deep Black, Crisp White, Satin Silk Sheen
+AVOID: Brown shoes, belt instead of suspenders, short sleeves, casual sports watch
+OCCASION: Gala, Wedding, Award Ceremony, Formal Dinner
 --------------------------------------------------
 STATS:
-  XP Earned Today: 93
+  XP Earned Today: 65
   AURELIA Level: 1
-  AURELIA XP: 93/100
-  Daily Reach: 1930 views
-  Total Global Reach: 1930 views
+  AURELIA XP: 65/100
+  Daily Reach: 3402 views
+  Total Global Reach: 3402 views
 ==================================================
 Message for Meraj-nim (+918929520956):
-AURELIA posted today: THE TEAL VELVET SMOKING (EVENING LUXE)
+AURELIA posted today: THE CLASSIC TUXEDO (BLACK TIE)
 Check it at: https://mweftco.github.io/mweftco/posts/post-008.html
 ==================================================
